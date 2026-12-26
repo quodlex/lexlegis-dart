@@ -1,0 +1,8 @@
+# A person who is not the author must approve each change to these paths.
+# See doc/guide/law-protection.md. The team needs write access to this repository.
+/laws/                  @quodlex/law-approvers
+/pubspec.yaml           @quodlex/law-approvers
+/pubspec.lock           @quodlex/law-approvers
+/pubspec_overrides.yaml @quodlex/law-approvers
+/dart_test.yaml         @quodlex/law-approvers
+/.github/               @quodlex/law-approvers

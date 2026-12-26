@@ -1,0 +1,33 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        # The minimum SDK of pubspec.yaml, and the stable SDK.
+        image: ["dart:3.5", "dart:stable"]
+    env:
+      DART_IMAGE: ${{ matrix.image }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: install
+        run: scripts/dart.sh dart pub get
+      - name: format
+        run: scripts/dart.sh dart format --output=none --set-exit-if-changed .
+      - name: analyze
+        run: scripts/dart.sh dart analyze --fatal-infos
+      - name: test
+        run: scripts/dart.sh dart test
