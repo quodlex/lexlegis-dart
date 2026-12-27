@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## 0.1.0
+
 The first version, planned as 0.1.0, follows version 0.1 of the specification, which is a draft. A later change of the draws or of the shrinking passes changes what a seed gives, so a seed of one version can give other steps in another version.
 
 - New `example/` with the wallet law, a release workflow that checks `dart pub publish --dry-run`, a dependency review workflow, and package topics and an issue tracker in `pubspec.yaml`.

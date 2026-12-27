@@ -1,6 +1,6 @@
 name: lexlegis
 description: Stateful property-based testing for Dart. You write laws, and lexlegis searches for a sequence of calls that breaks them.
-version: 0.1.0-dev
+version: 0.1.0
 repository: https://github.com/quodlex/lexlegis-dart
 issue_tracker: https://github.com/quodlex/lexlegis-dart/issues
 topics:
@@ -8,7 +8,6 @@ topics:
   - property-based-testing
   - stateful-testing
   - fuzzing
-publish_to: none
 
 environment:
   sdk: ^3.5.0
